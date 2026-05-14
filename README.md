@@ -1,0 +1,1 @@
+# Etkinlik-Kay-t-Sistemi
